@@ -350,6 +350,66 @@
    "url": "https://video.cdmx.gob.mx/redes/stream.m3u8",
    "web": "https://www.capital21.cdmx.gob.mx/",
    "fuente": "Señal en vivo publicada por el propio canal en su dominio oficial"
+  },
+  {
+   "id": "senal-colombia",
+   "nombre": "Señal Colombia",
+   "pais": "CO",
+   "paisNombre": "Colombia",
+   "idioma": "Español",
+   "categoria": "Cultura",
+   "tipo": "hls",
+   "url": "https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8",
+   "web": "https://www.senalcolombia.tv/",
+   "fuente": "Señal en vivo publicada por el propio canal en su dominio oficial"
+  },
+  {
+   "id": "paraguay-tv",
+   "nombre": "Paraguay TV",
+   "pais": "PY",
+   "paisNombre": "Paraguay",
+   "idioma": "Español",
+   "categoria": "General",
+   "tipo": "hls",
+   "url": "https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8",
+   "web": "https://www.paraguaytv.gov.py/",
+   "fuente": "Señal en vivo publicada por el propio canal en su dominio oficial"
+  },
+  {
+   "id": "tv-brasil",
+   "nombre": "TV Brasil",
+   "pais": "BR",
+   "paisNombre": "Brasil",
+   "idioma": "Portugués",
+   "categoria": "General",
+   "tipo": "hls",
+   "url": "https://tvbrasil-stream.ebc.com.br/index.m3u8",
+   "web": "https://tvbrasil.ebc.com.br/",
+   "fuente": "Señal en vivo publicada por el propio canal en su dominio oficial"
+  },
+  {
+   "id": "rpp-youtube",
+   "nombre": "RPP Noticias",
+   "pais": "PE",
+   "paisNombre": "Perú",
+   "idioma": "Español",
+   "categoria": "Noticias",
+   "tipo": "youtube",
+   "url": "JCgYSOFUMkA",
+   "web": "https://rpp.pe/",
+   "fuente": "Transmisión en vivo oficial del canal en YouTube (reproductor oficial)"
+  },
+  {
+   "id": "latina-noticias-youtube",
+   "nombre": "Latina Noticias 24/7",
+   "pais": "PE",
+   "paisNombre": "Perú",
+   "idioma": "Español",
+   "categoria": "Noticias",
+   "tipo": "youtube",
+   "url": "sLzfveqNEJc",
+   "web": "https://www.latina.pe/",
+   "fuente": "Transmisión en vivo oficial del canal en YouTube (reproductor oficial)"
   }
  ]
 }
