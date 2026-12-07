@@ -3,6 +3,43 @@
  "nota": "Solo canales y listas OFICIALES de YouTube (distribuidoras o estudios). Tipo 'canal' = id UC...; 'lista' = id de lista.",
  "secciones": [
   {
+   "id": "maratones-24-7",
+   "titulo": "24/7: maratones sin parar",
+   "destino": "24-7",
+   "items": [
+    {
+     "nombre": "Peppa Pig en Español Latino",
+     "tipo": "canal",
+     "id": "UCrreHSUa5rnuCVDeO8dX4eA",
+     "descripcion": "Canal oficial: episodios seguidos en español."
+    },
+    {
+     "nombre": "Pokémon en español",
+     "tipo": "canal",
+     "id": "UCp6YQGlRtUGKGJPxX-en6mw",
+     "descripcion": "Canal oficial de Pokémon en español."
+    },
+    {
+     "nombre": "Yu-Gi-Oh! en Español",
+     "tipo": "canal",
+     "id": "UCNRxWnRbaspGUlVQYvHf8gQ",
+     "descripcion": "Episodios oficiales doblados, uno tras otro."
+    },
+    {
+     "nombre": "Mr Bean (oficial)",
+     "tipo": "canal",
+     "id": "UCkAGrHCLFmlK3H2kd6isipg",
+     "descripcion": "Episodios y la serie animada, sin diálogos."
+    },
+    {
+     "nombre": "Peppa Pig (oficial, inglés)",
+     "tipo": "canal",
+     "id": "UCAOtE1V7Ots4DjM8JLlrYgg",
+     "descripcion": "Canal oficial en inglés."
+    }
+   ]
+  },
+  {
    "id": "peliculas-es",
    "titulo": "Películas completas en español",
    "destino": "peliculas",
