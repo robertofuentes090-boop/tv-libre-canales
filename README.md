@@ -30,3 +30,7 @@ Formato de cada canal:
 
 - Confirmar por escrito con cada canal (o en sus términos) que permite verlo desde apps de terceros.
 - Si un canal pide retirarse, se borra de la lista y se publica una versión nueva.
+
+## Contenido de YouTube (contenido.json)
+
+Listas y canales OFICIALES de YouTube que se ven dentro de la app (películas, series y anime en español). Solo distribuidoras o estudios dueños del contenido. `tipo` = `canal` (id que empieza con UC) o `lista` (id de lista de reproducción). `destino` = `peliculas`, `series` o `anime`.

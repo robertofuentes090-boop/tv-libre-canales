@@ -1,0 +1,81 @@
+{
+ "version": 1,
+ "nota": "Solo canales y listas OFICIALES de YouTube (distribuidoras o estudios). Tipo 'canal' = id UC...; 'lista' = id de lista.",
+ "secciones": [
+  {
+   "id": "peliculas-es",
+   "titulo": "Películas completas en español",
+   "destino": "peliculas",
+   "items": [
+    {
+     "nombre": "Movie Central en Español",
+     "tipo": "canal",
+     "id": "UCQJZ7iNyu1wBhwmkfB9lS5g",
+     "descripcion": "Películas completas con licencia, dobladas al español."
+    }
+   ]
+  },
+  {
+   "id": "anime-es",
+   "titulo": "Anime gratis en español",
+   "destino": "anime",
+   "items": [
+    {
+     "nombre": "Crunchyroll en Español",
+     "tipo": "canal",
+     "id": "UC-5MT-BUxTzkPTWMediyV0w",
+     "descripcion": "Canal oficial: primeros episodios, clips y estrenos."
+    },
+    {
+     "nombre": "Alquilamos Tsukumogami (TMS Latino)",
+     "tipo": "lista",
+     "id": "PLhLIuhReJ4ce4iS1HdgG9-GL9w179lnzM",
+     "descripcion": "Serie completa doblada al español latino, oficial de TMS."
+    },
+    {
+     "nombre": "La Rana Raponchi (TMS Latino)",
+     "tipo": "lista",
+     "id": "PLhLIuhReJ4ceor-g8l7Hnk5YBjlPJgIVu",
+     "descripcion": "Episodios oficiales en español latino de TMS Entertainment."
+    },
+    {
+     "nombre": "Yu-Gi-Oh! en Español",
+     "tipo": "canal",
+     "id": "UCNRxWnRbaspGUlVQYvHf8gQ",
+     "descripcion": "Yu-Gi-Oh! GX y 5D's doblados al español latino."
+    },
+    {
+     "nombre": "Beyblade Burst (Canal Oficial)",
+     "tipo": "canal",
+     "id": "UCYrAJQbEYs7frHpMse6ooBA",
+     "descripcion": "Episodios completos de Beyblade Burst en español."
+    },
+    {
+     "nombre": "Beyblade Latino",
+     "tipo": "canal",
+     "id": "UCDrqiuwNRbEahL1UEB0hkKQ",
+     "descripcion": "La serie original de Beyblade en español latino."
+    },
+    {
+     "nombre": "Beyblade Metal Fusion",
+     "tipo": "canal",
+     "id": "UCZKpePQA0dDV1tv73RhKBKQ",
+     "descripcion": "Beyblade Metal Fusion en español latino."
+    }
+   ]
+  },
+  {
+   "id": "series-es",
+   "titulo": "Series y novelas completas en español",
+   "destino": "series",
+   "items": [
+    {
+     "nombre": "Telemundo Series",
+     "tipo": "canal",
+     "id": "UCsDG_lFhRcvC14XRYVLeIfA",
+     "descripcion": "Canal oficial de Telemundo con capítulos de sus series y novelas."
+    }
+   ]
+  }
+ ]
+}

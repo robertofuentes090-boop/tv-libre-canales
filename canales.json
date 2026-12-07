@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "nota": "Lista blanca. Solo se agregan canales cuya senal publica el propio canal. Ver CANALES.md para el procedimiento.",
  "canales": [
   {
@@ -313,6 +313,42 @@
    "tipo": "hls",
    "url": "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
    "web": "https://www.arirang.com/",
+   "fuente": "Señal en vivo publicada por el propio canal en su dominio oficial"
+  },
+  {
+   "id": "rtve-la2",
+   "nombre": "La 2 (RTVE)",
+   "pais": "ES",
+   "paisNombre": "España",
+   "idioma": "Español",
+   "categoria": "Cultura",
+   "tipo": "hls",
+   "url": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8",
+   "web": "https://www.rtve.es/play/videos/directo/canales-lineales/la-2/",
+   "fuente": "Señal en vivo publicada por el propio canal en su dominio oficial"
+  },
+  {
+   "id": "galicia-tv-europa",
+   "nombre": "Galicia TV Europa",
+   "pais": "ES",
+   "paisNombre": "España",
+   "idioma": "Español/Gallego",
+   "categoria": "General",
+   "tipo": "hls",
+   "url": "https://crtvg-europa.flumotion.cloud/playlist.m3u8",
+   "web": "https://www.crtvg.es/",
+   "fuente": "Señal en vivo publicada por el propio canal en su dominio oficial"
+  },
+  {
+   "id": "capital-21",
+   "nombre": "Capital 21",
+   "pais": "MX",
+   "paisNombre": "México",
+   "idioma": "Español",
+   "categoria": "Cultura",
+   "tipo": "hls",
+   "url": "https://video.cdmx.gob.mx/redes/stream.m3u8",
+   "web": "https://www.capital21.cdmx.gob.mx/",
    "fuente": "Señal en vivo publicada por el propio canal en su dominio oficial"
   }
  ]
