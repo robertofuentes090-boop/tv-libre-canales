@@ -4,38 +4,44 @@
  "secciones": [
   {
    "id": "maratones-24-7",
-   "titulo": "24/7: maratones sin parar",
+   "titulo": "24/7 en vivo",
    "destino": "24-7",
+   "nota": "Canales OFICIALES que suelen transmitir en vivo 24/7. La app solo muestra los que están EN VIVO en ese momento.",
    "items": [
     {
-     "nombre": "Peppa Pig en Español Latino",
-     "tipo": "canal",
-     "id": "UCrreHSUa5rnuCVDeO8dX4eA",
-     "descripcion": "Canal oficial: episodios seguidos en español."
+     "nombre": "Pocoyó Directos (oficial)",
+     "tipo": "directo",
+     "id": "UCgeMQV1MSLMUlWtBSeFUajg"
     },
     {
-     "nombre": "Pokémon en español",
-     "tipo": "canal",
-     "id": "UCp6YQGlRtUGKGJPxX-en6mw",
-     "descripcion": "Canal oficial de Pokémon en español."
+     "nombre": "Pocoyó Español (oficial)",
+     "tipo": "directo",
+     "id": "@pocoyo"
     },
     {
-     "nombre": "Yu-Gi-Oh! en Español",
-     "tipo": "canal",
-     "id": "UCNRxWnRbaspGUlVQYvHf8gQ",
-     "descripcion": "Episodios oficiales doblados, uno tras otro."
+     "nombre": "Pocoyó Latino (oficial)",
+     "tipo": "directo",
+     "id": "@pocoyolatam"
+    },
+    {
+     "nombre": "Masha y el Oso (oficial)",
+     "tipo": "directo",
+     "id": "UCuSo4gcgxJRf4Bzu43wwVyg"
+    },
+    {
+     "nombre": "Peppa Pig Español Latino (oficial)",
+     "tipo": "directo",
+     "id": "UCrreHSUa5rnuCVDeO8dX4eA"
+    },
+    {
+     "nombre": "Peppa Pig (oficial)",
+     "tipo": "directo",
+     "id": "UCAOtE1V7Ots4DjM8JLlrYgg"
     },
     {
      "nombre": "Mr Bean (oficial)",
-     "tipo": "canal",
-     "id": "UCkAGrHCLFmlK3H2kd6isipg",
-     "descripcion": "Episodios y la serie animada, sin diálogos."
-    },
-    {
-     "nombre": "Peppa Pig (oficial, inglés)",
-     "tipo": "canal",
-     "id": "UCAOtE1V7Ots4DjM8JLlrYgg",
-     "descripcion": "Canal oficial en inglés."
+     "tipo": "directo",
+     "id": "UCkAGrHCLFmlK3H2kd6isipg"
     }
    ]
   },
